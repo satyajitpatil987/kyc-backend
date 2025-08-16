@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "recharts": "^3.1.2"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^9.2.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.12"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "name": "kyc-clone",
+  "version": "1.0.0",
+  "main": "server.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
